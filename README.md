@@ -43,7 +43,7 @@ scripts/
 
 ## Data availability
 
-The RNA-seq, ATAC-seq, and scRNA-seq files will be publicly available upon publication at the National Bioscience Database Center (NBDC). The general eQTL and caQTL summary statistics for all tested variant-gene/peak pairs, as well as btcEnh regions identified by ReapTEC, will be accessed by applying at the NBDC. Meta-analyzed GWAS summary statistics (SLE, Graves’ disease, and hepatitis B) will be publicly deposited at the NBDC. molQTL data can be interactively and visually accessed in the IMMAGINE database (https://immagine.jp).
+The RNA-seq, ATAC-seq, and scRNA-seq files will be available upon publication at a public data repository. The general eQTL and caQTL summary statistics for all tested variant-gene/peak pairs, as well as btcEnh regions identified by ReapTEC, will be accessed by applying at a public data repository. Meta-analyzed GWAS summary statistics (SLE, Graves’ disease, and hepatitis B) will be publicly deposited at a public data repository. molQTL data can be interactively and visually accessed in the IMMAGINE database (https://immagine.jp).
 
 ## Citation
 
