@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# R
+.Rhistory
+.RData
+.Rproj.user
+
+# Claude Code local settings
+.claude/settings.local.json
